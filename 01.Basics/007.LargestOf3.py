@@ -10,3 +10,17 @@ elif first >= second and first >= third:
 else:
     print(f"Highest number is:{second}")
 
+
+
+# f = int(input("ENter 1st:"))
+# s = int(input("ENter 2nd:"))
+# t = int(input("ENter 3rd:"))
+
+# if f > s and f > t:
+#     print(f"1st no {f} is the largest one")
+    
+# elif s > f and s > t:
+#     print(f"2nd no {s} is the largest one")
+    
+# else:
+#     print(f"3rd no {t} is the largest one")

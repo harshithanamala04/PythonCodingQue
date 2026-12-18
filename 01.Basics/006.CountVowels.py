@@ -2,6 +2,7 @@
 # Example: input Python → output 1
 
 def cnt_vowels(word):
+    # vowels = 'aeiou'
     vowels = ['a','e','i','o','u']
     cnt = 0
 

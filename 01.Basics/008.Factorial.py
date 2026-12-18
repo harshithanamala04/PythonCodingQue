@@ -16,3 +16,10 @@ print(prod)
 # print(fact(num))
 
 # Point to remember when using recursion use base case then followed by recursive case..
+
+
+# 4! = 24
+# 3! = 4!/4 = 24/4 = 6
+# 2! = 3!/3 = 2
+# 1! = 2!/2 = 1
+### 0! = 1!/1 = 1  it follows a clear division pattern
