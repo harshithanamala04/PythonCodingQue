@@ -19,3 +19,12 @@ if sec_maxi == float('-inf'):
     print("There is no second largest distinct number in the list")
 else:
     print(sec_maxi)
+
+
+# n = int(input("Enter how many numbers u want:"))
+# nums = list(map(int,input("Enter Numbers:").split()))[:n]
+
+# unique_num = list(set(nums))
+# unique_num.sort()
+
+# print(unique_num[-2])
